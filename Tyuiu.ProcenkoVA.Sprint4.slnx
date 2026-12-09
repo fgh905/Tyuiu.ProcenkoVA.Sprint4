@@ -5,8 +5,8 @@
     <Project Path="Tyuiu.ProcenkoVA.Sprint4.Task0.V12/Tyuiu.ProcenkoVA.Sprint4.Task0.V12.csproj" />
   </Folder>
   <Folder Name="/Task1/">
-    <Project Path="Tyuiu.ProcenkoVA.Sprint4.Task1.V12.Lib/Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Lib.csproj" />
-    <Project Path="Tyuiu.ProcenkoVA.Sprint4.Task1.V12.Test/Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Test.csproj" />
-    <Project Path="Tyuiu.ProcenkoVA.Sprint4.Task1.V12/Tyuiu.ProcenkoVA.Sprint4.Task1.V30.csproj" />
+    <Project Path="Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Lib/Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Lib.csproj" />
+    <Project Path="Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Test/Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Test.csproj" />
+    <Project Path="Tyuiu.ProcenkoVA.Sprint4.Task1.V30/Tyuiu.ProcenkoVA.Sprint4.Task1.V30.csproj" />
   </Folder>
 </Solution>
