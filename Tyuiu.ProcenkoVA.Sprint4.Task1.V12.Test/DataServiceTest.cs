@@ -1,6 +1,6 @@
-﻿using Tyuiu.ProcenkoVA.Sprint4.Task2.V17.Lib;
+﻿using Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Lib;
 
-namespace Tyuiu.ProcenkoVA.Sprint4.Task2.V17.Test
+namespace Tyuiu.ProcenkoVA.Sprint4.Task1.V30.Test
 {
     [TestClass]
     public sealed class DataServiceTest
@@ -10,10 +10,10 @@ namespace Tyuiu.ProcenkoVA.Sprint4.Task2.V17.Test
         {
             DataService ds = new DataService();
 
-            int[] array = { 3, 4, 5, 6, 7, 8, 9, 4, 6 };
+            int[] array = { 6, 7, 8, 7, 6, 5, 6, 9, 9, 5, 7, 9, 7, 8, 7 };
 
             int res = ds.Calculate(array);
-            int wait = 945;
+            int wait = 13824;
 
             Assert.AreEqual(wait, res);
         }
